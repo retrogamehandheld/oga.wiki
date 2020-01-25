@@ -1,0 +1,1 @@
+Welcome to the Odroid Go Advance wiki hosted by RetroGameHandhelds!  While HardKernel hosts their own wiki at https://wiki.odroid.com/odroid_go_advance/start for the device, this page should help with reducing the confusion surrounding the wider community builds. 
