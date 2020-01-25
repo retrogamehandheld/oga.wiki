@@ -10,4 +10,4 @@ A popular retrogaming distribution forked from RecalBox, and built using the emb
 A distribution from The Retro Arena, largely based on Ubuntu Minimal 64bit, libretro, and EmulationStation but with additional emulators and tweaks to improve the user experience, and include the DrasTic DS emulator as an option (though performance can very widely). 
 
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
-This 64 bit distribution descends from CoreELEC and LibreELEC, which are bare-bones embedded-type Linux builds. EmulationStation, libretro, and other emulators are added on top.
+This 64 bit distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top.
