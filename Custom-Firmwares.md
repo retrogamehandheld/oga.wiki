@@ -12,5 +12,5 @@ A distribution from The Retro Arena, largely based on Ubuntu Minimal 64bit, libr
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
 This 64 bit distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top.
 
-## Rumored - [Laaka](http://www.lakka.tv/):<br>
+## Rumored - [Lakka](http://www.lakka.tv/):<br>
 Laaka is another descendent of the ELEC family of OSes, but this one uses RetroArch for a user frontend rather than Emulation Station. 
