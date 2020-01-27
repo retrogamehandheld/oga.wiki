@@ -4,13 +4,13 @@ The term is a bit of a misnomer, as these are really OS builds but there are a l
 This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 64-bit LTS, Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience, including SMB access to the ROM path. It also includes a file manager to copy ROMs and save states from/to a USB storage device, and global state save-on-exit and load-on-start.
 
 ## [Batocera](https://batocera.org/):<br>
-A popular retrogaming distribution forked from RecalBox, this build is designed to be very efficient, but is not yet 64 bit.
+A popular retrogaming distribution forked from RecalBox, this build is designed to be very lightweight and efficient, but is not yet 64 bit.
 
 ## [TheRA](https://theretroarena.com/):<br>
 A distribution from The Retro Arena, largely based on Ubuntu Minimal 64-bit, libretro, and EmulationStation but with additional emulators and tweaks to improve the user experience, and include the DraStic DS emulator as an option (though performance can very widely). 
 
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
-This 64 bit distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. 
+This 64 bit distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more. 
 
 ## [Debian Buster](https://forum.odroid.com/viewtopic.php?f=193&t=37399):<br>
 This is a straight port of the full Debian Buster for ARM64 platforms, and is meant for development and testing rather than local gaming. However, it's also useful for running the Advance as a straight-up SBC. 
