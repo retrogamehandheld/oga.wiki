@@ -1,5 +1,8 @@
-HardKernel: https://www.hardkernel.com/shop/odroid-go-advance/
+### HardKernel:<br>
+https://www.hardkernel.com/shop/odroid-go-advance/
 
-AmeriDroid: https://ameridroid.com/products/odroid-go-advance
+### AmeriDroid (official RGH retail partner):<br>
+https://ameridroid.com/products/odroid-go-advance
 
-ODROID UK: https://www.odroid.co.uk/ODROID-GO-Advance
+### ODROID UK:<br>
+https://www.odroid.co.uk/ODROID-GO-Advance
