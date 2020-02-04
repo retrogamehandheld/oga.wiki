@@ -13,7 +13,7 @@ A distribution from The Retro Arena, based on hardKernel's stock OS and kernel, 
 This 64 bit distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more. 
 
 ## [Debian Buster](https://forum.odroid.com/viewtopic.php?f=193&t=37399):<br>
-This is a straight port of the full Debian Buster for ARM64 platforms, and is meant for development and testing rather than local gaming. However, it's also useful for running the Advance as a straight-up SBC. 
+This is a straight port of the full Debian Buster for ARM64 platforms, and is meant for development and testing rather than local gaming. However, it's also useful for running the Advance as a straight-up SBC, and can certainly be configured as a (rather heavy) gaming station via APT packages. 
 
 ## Rumored - [Lakka](http://www.lakka.tv/):<br>
 Laaka is another descendent of the ELEC family of OSes, but this one uses RetroArch for a user frontend rather than Emulation Station. 
