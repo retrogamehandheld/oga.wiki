@@ -1,7 +1,7 @@
 The term is a bit of a misnomer, as these are really OS builds but there are a large number announced and/or becoming available for this device. Hopefully this page will help redice any confusion and answer questions between them.
 
 ## Stock/Default:<br>
-This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 64-bit LTS, Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience, including SMB access to the ROM path. It also includes a file manager to copy ROMs and save states from/to a USB storage device, and global state save-on-exit and load-on-start.
+This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 LTS (AARM64), Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience, including SMB access to the ROM path. It also includes a file manager to copy ROMs and save states from/to a USB storage device, and global state save-on-exit and load-on-start.
 
 ## [Batocera](https://batocera.org/):<br>
 A popular retrogaming distribution forked from RecalBox, this build is designed to be very lightweight and efficient (built using Buildroot), but is still 32 bit. 
