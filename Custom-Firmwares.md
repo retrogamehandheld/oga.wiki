@@ -16,4 +16,4 @@ This 64 bit distribution descends originally from the ELEC (Embedded Linux Enter
 This is a straight port of the full Debian Buster for ARM64 platforms, and is meant for development and testing rather than local gaming. However, it's also useful for running the Advance as a straight-up SBC, and can theoretically be configured as a (rather heavy) gaming station via APT packages. 
 
 ## Rumored - [Lakka](http://www.lakka.tv/):<br>
-Laaka is another descendent of the ELEC family of OSes, but this one uses RetroArch for a user frontend rather than Emulation Station. 
+Laaka is another descendent of the ELEC family of OSes, but this one uses RetroArch for a user frontend rather than Emulation Station. So far Lakka builds for ARM are all 32 bit, but with the related EmuELEC trying to gain ARM64 support, Lakka might also. 
