@@ -27,4 +27,3 @@ List courtesy of Crash Override via schpreck<br>
 * SegaCD - requires bios_CD_U.bin BIOS in /opt/libretro/genesis-plus-gx
 * TurboGrafx 16 CD - requires syscard3.pce BIOS in /opt/libretro/beetle-pce-fast
 * PlayStation - optional BIOS in /opt/libretro/pcsx_rearmed<br>
-List courtesy of Crash Override via schprek
