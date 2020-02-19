@@ -19,6 +19,9 @@ Any Linux compatible adapter should work if drivers are provided. The HardKernel
 * [AmeriDroid WiFi Module 5](https://ameridroid.com/products/wifi-module-5)
 
 ## Where do the BIOS files go?<br>
+It depends on which OS you're using. 
+
+### Stock:<br>
 List courtesy of Crash Override via schpreck<br>
 * Atari Lynx - requires lynxboot.img BIOS in /opt/libretro/handy
 * SegaCD - requires bios_CD_U.bin BIOS in /opt/libretro/genesis-plus-gx
