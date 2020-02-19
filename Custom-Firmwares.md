@@ -1,6 +1,6 @@
 The term is a bit of a misnomer, as these are really OS builds but there are a large number announced and/or becoming available for this device. Hopefully this page will help reduce any confusion and answer questions between them.
 
-## Stock/Default:<br>
+## [Stock/Default](https://wiki.odroid.com/odroid_go_advance/start#how_to_use_odroid-go-advance):<br>
 This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 LTS (AARM64), Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience, including SMB access to the ROM path. It also includes a file manager to copy ROMs and save states from/to a USB storage device, and global state save-on-exit and load-on-start.
 
 ## [Batocera](https://batocera.org/):<br>
