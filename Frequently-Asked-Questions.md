@@ -17,7 +17,7 @@ Any Linux compatible adapter should work if drivers are provided. The HardKernel
 * More to be added
 
 ## Where do the BIOS files go?<br>
-List courtesy of Crash Override via schprek<br>
+List courtesy of Crash Override via schpreck<br>
 * Atari Lynx - requires lynxboot.img BIOS in /opt/libretro/handy
 * SegaCD - requires bios_CD_U.bin BIOS in /opt/libretro/genesis-plus-gx
 * TurboGrafx 16 CD - requires syscard3.pce BIOS in /opt/libretro/beetle-pce-fast
