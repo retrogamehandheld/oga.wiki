@@ -14,7 +14,9 @@ It doesn't. There are a number of ["Custom firmwares"](https://github.com/retrog
 Any Linux compatible adapter should work if drivers are provided. The HardKernel-provided OS image includes support for all of the ODROID-branded USB WiFi adapters that they sell. In addition, the following adapters also have drivers included:<br>
 
 * [Edimax EW-7611ULB](https://www.amazon.com/gp/product/B01KVZB3A4/)
-* More to be added
+* [ODROID WiFi Module 0](https://ameridroid.com/products/wifi-module-0)
+* [ODROID WiFi Module 5a](https://ameridroid.com/products/wifi-module-5a)
+* [AmeriDroid WiFi Module 5](https://ameridroid.com/products/wifi-module-5)
 
 ## Where do the BIOS files go?<br>
 List courtesy of Crash Override via schpreck<br>
