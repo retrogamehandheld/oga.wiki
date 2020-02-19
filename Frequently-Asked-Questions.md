@@ -1,5 +1,5 @@
 ## Where can I buy this device?<br>
-Check out our [Where to Buy](https://github.com/retrogamehandheld/oga/wiki/Where-to-buy) page.
+Check out our [Where to Buy](https://github.com/retrogamehandheld/oga/wiki/Where-to-buy) page.  Be aware that demand is currently high and supply is very low. Be patient. 
 
 ## I don't see an AliExpress link!<br>
 That's correct, HardKernel, the makers of the Odroid Go Advance, are a South Korean company. Don't expect an AliExpress store with the usual cheap shipping. 
@@ -15,3 +15,10 @@ Any Linux compatible adapter should work if drivers are provided. The HardKernel
 
 * [Edimax EW-7611ULB](https://www.amazon.com/gp/product/B01KVZB3A4/)
 * More to be added
+
+## Where do the BIOS files go?<br>
+* Atari Lynx - requires lynxboot.img BIOS in /opt/libretro/handy
+* SegaCD - requires bios_CD_U.bin BIOS in /opt/libretro/genesis-plus-gx
+* TurboGrafx 16 CD - requires syscard3.pce BIOS in /opt/libretro/beetle-pce-fast
+* PlayStation - optional BIOS in /opt/libretro/pcsx_rearmed<br>
+List courtesy of Crash Override via schprek
