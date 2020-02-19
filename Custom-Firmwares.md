@@ -7,7 +7,7 @@ This is the HardKernel developed "official" firmware for the device. Based on Ub
 A popular retrogaming distribution forked from RecalBox, this build is designed to be very lightweight and efficient (built using Buildroot), but is still 32 bit. 
 
 ## [TheRA](https://theretroarena.com/):<br>
-A distribution from The Retro Arena, based on HardKernel's stock OS and kernel, but with additional emulators and tweaks to improve the user experience, and including the DraStic DS emulator as an option (though performance can very widely). 
+A distribution from The Retro Arena, based on HardKernel's stock OS and kernel, but with additional emulators and tweaks to improve the user experience. 
 
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
 This distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more. The team had originally intended for this to be a 64 bit distribution but it is currently 32 bit.
