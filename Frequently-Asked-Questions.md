@@ -11,7 +11,7 @@ It's not difficult, and HardKernel has [YouTube videos of the assembly process](
 It doesn't. There are a number of ["Custom firmwares"](https://github.com/retrogamehandheld/oga/wiki/Custom-Firmwares), which are actually operating system builds that get installed to SD card. In addition to the OS image provided by HardKernel for download, a number of developers are working on their own alternatives to serve different niches. 
 
 ## What WiFi adapters work?<br>
-Any Linux compatible adapter should work if drivers are provided. The HardKernel-provided OS image includes support for all of the ODROID-branded USB WiFi adapters that they sell. In addition, the following adapters also have drivers included:<br>
+Any Linux compatible adapter should work if drivers are provided. The HardKernel-provided OS image includes support for a number of WiFI chipsets. The following devices have been confirmed to work:<br>
 
 * [Edimax EW-7611ULB](https://www.amazon.com/gp/product/B01KVZB3A4/)
 * [ODROID WiFi Module 0](https://ameridroid.com/products/wifi-module-0)
