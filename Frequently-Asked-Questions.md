@@ -25,7 +25,8 @@ Depends on what OS you're running:<br>
 * Stock: Logon with odroid/odroid and use sudo
 * The RetroArena: Logon with odroid/odroid and use sudo
 * EmuELEC: root/emuelec
-* Batocera: 
+* Batocera: root/Linux
+* Debian Buster: root/odroid
 
 ## Where do the BIOS files go?<br>
 Also depends on which OS you're using.<br>
