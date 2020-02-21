@@ -20,9 +20,15 @@ Any Linux compatible adapter should work if drivers are provided. The HardKernel
 * [TP-Link TL-WN725N](https://www.amazon.com/TP-Link-wireless-network-Adapter-SoftAP/dp/B008IFXQFU/)
 * [Goliton RT3070](https://www.amazon.com/Goliton-Wireless-Network-Transmitter-Receiver/dp/B016I6DJ5C/)
 
-## Where do the BIOS files go?<br>
-It depends on which OS you're using. 
+## What's the root password?<br?
+Depends on what OS you're running:<br>
+* Stock: Logon with odroid/odroid and use sudo
+* The RetroArena: Logon with odroid/odroid and use sudo
+* EmuELEC: root/emuelec
+* Batocera: 
 
+## Where do the BIOS files go?<br>
+Also depends on which OS you're using.<br>
 ### Stock:<br>
 List courtesy of Crash Override via schpreck<br>
 * Atari Lynx - requires lynxboot.img BIOS in /opt/libretro/handy
