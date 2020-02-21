@@ -17,6 +17,7 @@ Any Linux compatible adapter should work if drivers are provided. The HardKernel
 * [ODROID WiFi Module 0](https://ameridroid.com/products/wifi-module-0)
 * [ODROID WiFi Module 5a](https://ameridroid.com/products/wifi-module-5a)
 * [AmeriDroid WiFi Module 5](https://ameridroid.com/products/wifi-module-5)
+* [TP-Link TL-WN725N] (https://www.amazon.com/TP-Link-wireless-network-Adapter-SoftAP/dp/B008IFXQFU/)
 
 ## Where do the BIOS files go?<br>
 It depends on which OS you're using. 
