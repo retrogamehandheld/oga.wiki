@@ -3,11 +3,11 @@ The term is a bit of a misnomer, as these are really OS builds but there are a l
 ## [Stock/Default](https://wiki.odroid.com/odroid_go_advance/start#how_to_use_odroid-go-advance):<br>
 This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 LTS (AARM64), Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience, including SMB access to the ROM path. It also includes a file manager to copy ROMs and save states from/to a USB storage device, and global state save-on-exit and load-on-start.
 
-## [Batocera](https://batocera.org/):<br>
-A popular retrogaming distribution forked from RecalBox, this build is designed to be very lightweight and efficient (built using Buildroot), but is still 32 bit. 
+## [The Retro Arena](https://theretroarena.com/):<br>
+A distribution from The Retro Arena, based on HardKernel's stock OS and kernel, but with additional emulators and tweaks to improve the user experience. As this OS builds off of stock rather than starting from scratch, it's fairly advanced compared to the others.
 
-## [TheRA](https://theretroarena.com/):<br>
-A distribution from The Retro Arena, based on HardKernel's stock OS and kernel, but with additional emulators and tweaks to improve the user experience. 
+## [Batocera](https://batocera.org/):<br>
+A popular retrogaming distribution forked from RecalBox, this build is designed to be very lightweight and efficient (built using Buildroot), but is still 32 bit.
 
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
 This distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more. The team had originally intended for this to be a 64 bit distribution but it is currently 32 bit.
