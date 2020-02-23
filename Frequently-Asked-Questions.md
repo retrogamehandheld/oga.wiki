@@ -39,3 +39,6 @@ List courtesy of Crash Override via schpreck<br>
 
 ### TheRA:<br>
 The Retro Arena build is based off of stock, and uses the same four locations above. 
+
+### EmuELEC: <br>
+All BIOS files go in /storage/roms/bios (or /roms/bios via SMB).
