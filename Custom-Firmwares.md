@@ -10,7 +10,7 @@ A distribution from The Retro Arena (a noteworthly SBC development team), based 
 Another stock based build, this one adds RetroArch in the EmulationStation UI, allowing one to use RetroArch directly, including all of the more complex configurations. It doesn't have an official name yet but it does exist. :)
 
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
-This distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more, making for an extremely light Linux layer.
+This distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more, making for an extremely light Linux layer. This started off on AmLogic set-top-boxes and still has some elements left over from there in their Go Advance build, but they are working hard to remove them. 
 
 ## [Batocera](https://batocera.org/):<br>
 A popular retrogaming distribution forked from RecalBox and based on Buildroot, this build is designed to be very lightweight and efficient. It's still 32 bit but has acceptable or better performance on most emulators, and buildroot-based Linuxes are essentially embedded firmware, they're so light. 
