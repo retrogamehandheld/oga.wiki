@@ -6,6 +6,9 @@ This is the HardKernel developed "official" firmware for the device. Based on Ub
 ## [The Retro Arena](https://theretroarena.com/):<br>
 A distribution from The Retro Arena (a noteworthly SBC development team), based on HardKernel's stock OS and kernel, but with additional emulators and tweaks to improve the user experience. As this OS builds off of stock rather than starting from scratch, it's fairly advanced compared to the others. However, so far it's the only OS building off of stock. It includes several stock features like save state on exit, auto-resume state on restart, and access to the ROM and config paths via SMB when attached to a network.
 
+## [Val's RetroArch build](https://mega.nz/#!L58SHQpK!21IuPmPpLyIlJkvT2xBT0DjUZMUVdEMhlyC-j0vFN44) <br>
+Another stock based build, this one adds RetroArch in the EmulationStation UI, allowing one to use RetroArch directly, including all of the more complex configurations. It doesn't have an official name yet but it does exist. :)
+
 ## [EmuELEC](https://github.com/EmuELEC/EmuELEC):<br>
 This distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more, making for an extremely light Linux layer.
 
@@ -15,5 +18,5 @@ A popular retrogaming distribution forked from RecalBox and based on Buildroot, 
 ## [Debian Buster](https://forum.odroid.com/viewtopic.php?f=193&t=37399):<br>
 This is a straight port of the full Debian Buster for ARM64 platforms, and is meant for development and testing rather than local gaming. However, it's also useful for running the Advance as a straight-up SBC, and can theoretically be configured as a (rather heavy) gaming station via APT packages. Don't expect the best gaming performance, though this would make a fine development environment for development directly on the device (or as a pocket server, among many other potential uses).
 
-## Rumored - [Lakka](http://www.lakka.tv/):<br>
+## Upcoming - [Lakka](http://www.lakka.tv/):<br>
 Lakka is another descendent of the ELEC family of OSes, but this one uses RetroArch for a user frontend rather than Emulation Station. If you're a fan of RetroArch and it's unified configurations and controls, this is the OS build for you, though you'll be limited to libretro emulation cores in eschange for that configuration and feature convenience. 
