@@ -14,7 +14,8 @@ Another stock based build, this one adds RetroArch in the EmulationStation UI, a
 [Home Page](https://github.com/EmuELEC/EmuELEC)<br>
 This buildroot-based distribution descends originally from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes. EmulationStation, libretro, and other emulators are added on top. The ELEC projects are extremely slim, lightweight Linux distros intended to provide "just enough OS" to run the applications intended, and no more. This is still an Alpha build according to the devs; it started off on AmLogic set-top-boxes and still has some elements left over from there in their Go Advance build. However, they are the first to have an in place updater that doesn't require a reflash. This OS is probably the most ideal one for those who like to tweak their setups, as it requires it to get the best out of the system. 
 
-## [Batocera](https://batocera.org/):<br>
+## [Batocera](https://batocera.org/upgrades/odroidgoa/beta/last/):<br>
+[Home Page](https://batocera.org/)<br>
 A popular retrogaming distribution forked from RecalBox and based on Buildroot, this build is designed to be very lightweight and efficient. It's still 32 bit but has acceptable or better performance on most emulators, and buildroot-based Linuxes are essentially embedded firmware, they're so light. There's a very experienced team behind this build, and it's available on a large number of other platforms, even including x86 and x64. 
 
 ## [Debian Buster](https://forum.odroid.com/viewtopic.php?f=193&t=37399):<br>
