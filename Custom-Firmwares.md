@@ -1,7 +1,7 @@
 The term is a bit of a misnomer, as these are really OS builds but there are a large number announced and/or becoming available for this device. Hopefully this page will help reduce any confusion and answer questions between them.
 
 ## [Stock/Default](https://wiki.odroid.com/odroid_go_advance/start#how_to_use_odroid-go-advance):<br>
-This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 LTS (AARM64) via debootstrap (for a sub-minimal install), Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience. However, the developer has clearly indicated that this, while usable as a standalone OS, is meant to be a base for others to develop their own bulds for the device, and may always be somewhat behind in emulator support. 
+This is the HardKernel developed "official" firmware for the device. Based on Ubuntu 18.04 LTS (AARM64) via debootstrap (for a sub-minimal install), Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience. However, the developer has clearly indicated that this, while usable as a standalone OS, is meant to be a base for others to develop their own bulds for the device, and may always be somewhat behind in emulator support. It's usable by end users but the below build will almost always provide a better experience. 
 
 ## [The Retro Arena](https://forum.odroid.com/viewtopic.php?f=193&t=37281):<br>  
 [Homepage](https://theretroarena.com/)<br>
