@@ -20,7 +20,7 @@ Any Linux compatible adapter should work if drivers are provided. The HardKernel
 * [TP-Link TL-WN725N](https://www.amazon.com/TP-Link-wireless-network-Adapter-SoftAP/dp/B008IFXQFU/)
 * [Goliton RT3070](https://www.amazon.com/Goliton-Wireless-Network-Transmitter-Receiver/dp/B016I6DJ5C/)
 
-## What's the root password?<br?
+## What's the root password?<br>
 Depends on what OS you're running:<br>
 * Stock: Logon with odroid/odroid and use sudo
 * The RetroArena: Logon with odroid/odroid and use sudo
