@@ -10,6 +10,9 @@ It's not difficult, and HardKernel has [YouTube videos of the assembly process](
 ## What OS does it come with?<br>
 It doesn't. There are a number of ["Custom firmwares"](https://github.com/retrogamehandheld/oga/wiki/Custom-Firmwares), which are actually operating system builds that get installed to SD card. In addition to the OS image provided by HardKernel for download, a number of developers are working on their own alternatives to serve different niches. 
 
+## What are the hotkeys?<br>
+It differs with each OS build. Check [this Wiki page](https://github.com/retrogamehandheld/oga/wiki/Hotkey-Combos) for more info. 
+
 ## What WiFi adapters work?<br>
 Any Linux compatible adapter should work if drivers are provided. The HardKernel-provided OS image includes support for a number of WiFI chipsets. The following devices have been confirmed to work:<br>
 
