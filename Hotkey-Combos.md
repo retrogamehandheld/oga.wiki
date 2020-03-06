@@ -16,10 +16,10 @@
 * F3 + Right bumper toggles between headphones and speakers
 
 ## PPSSPP Mapping
-F1 = Exit PPSSPP
-F3 = Select
-F4 = Start
-F6 = PPSSPP Menu
+* F1 = Exit PPSSPP
+* F3 = Select
+* F4 = Start
+* F6 = PPSSPP Menu
 
 ## DraStic Mapping
 
