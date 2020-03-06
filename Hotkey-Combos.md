@@ -1,5 +1,5 @@
-#EmuELEC
-##In-game hotkeys for Retroarch (some of them also work on Amiberry):
+# EmuELEC
+## In-game hotkeys for Retroarch (some of them also work on Amiberry):
 * F1 + Up/down controls volume
 * F1 + LB Loads Savestate / RB saves
 * F1 + 4 Shows/hides FPS
@@ -10,11 +10,11 @@
 * F1 + dpad left/right change save slot
 * For other emulators F1 + 6 quits emulator
 
-##Global hotkey combos:
+## Global hotkey combos:
 * F3 + Dpad up/down changes volume
 * F3 + Dpad left/right changes brightness
 * F3 + Right bumper toggles between headphones and speakers
 
-#The Retro Arena
+# The Retro Arena
 
-#Val's Build
+# Val's Build
