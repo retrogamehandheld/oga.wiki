@@ -26,3 +26,8 @@
 # The Retro Arena
 
 # Val's Build
+* F3+up/down: screen brightness
+* F3+left/right: vol
+* power button: sleep
+* F3+power button: shutdown cleanly
+* F3+L1/R1: perfnorm/perfmax
