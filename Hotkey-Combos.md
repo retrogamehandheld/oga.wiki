@@ -25,7 +25,7 @@
 
 # The Retro Arena
 
-# Val's Build
+# RetroRoller
 * F3+up/down: screen brightness
 * F3+left/right: vol
 * power button: sleep
