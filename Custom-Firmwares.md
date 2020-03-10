@@ -9,7 +9,7 @@ A distribution from The Retro Arena (a noteworthly SBC development team), based 
 
 ## [RetroRoller](https://mega.nz/#!e18xSRwQ!-MLRozykgSpn)<br>
 Decrypt Key Ppsd6d9O-E <br>
-[GitHub page](https://github.com/valadaa48/retroroller)
+[GitHub page](https://github.com/valadaa48/retroroller)<br>
 Another stock based build, this one adds RetroArch in the EmulationStation UI, allowing one to use RetroArch directly, including all of the more complex configurations, or start it core-by-core via EmulationStation. This works a lot like EmuELEC or Batocera, but is based on the HardKernel-provided Ubuntu kernel and minimal build, which is a very differently optimized environment.
 
 ## [EmuELEC](https://forum.odroid.com/viewtopic.php?f=193&t=37516):<br>
