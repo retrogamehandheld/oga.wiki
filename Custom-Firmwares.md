@@ -7,7 +7,8 @@ This is the HardKernel developed "official" firmware for the device. Based on Ub
 [Homepage](https://theretroarena.com/)<br>
 A distribution from The Retro Arena (a noteworthly SBC development team), based on HardKernel's stock OS and kernel, but with additional emulators and tweaks to further improve the user experience. It includes several stock features like save state on exit, auto-resume state on restart, and access to the ROM and config paths via SMB when attached to a network, but has a lot more preconfigured emulators and a better handheld theme as default. This is probably the best choice for people looking for a "pick up and go" OS image for their Go Advance. 
 
-## [RetroRoller](https://mega.nz/#!e18xSRwQ!-MLRozykgSpn) Decrypt Key Ppsd6d9O-E <br>
+## [RetroRoller](https://mega.nz/#!e18xSRwQ!-MLRozykgSpn)<br>
+Decrypt Key Ppsd6d9O-E <br>
 [GitHub page](https://github.com/valadaa48/retroroller)
 Another stock based build, this one adds RetroArch in the EmulationStation UI, allowing one to use RetroArch directly, including all of the more complex configurations, or start it core-by-core via EmulationStation. This works a lot like EmuELEC or Batocera, but is based on the HardKernel-provided Ubuntu kernel and minimal build, which is a very differently optimized environment.
 
