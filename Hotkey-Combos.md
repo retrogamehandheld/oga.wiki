@@ -26,8 +26,9 @@
 # The Retro Arena
 
 # RetroRoller
-* F3+up/down: screen brightness
-* F3+left/right: vol
-* power button: sleep
-* F3+power button: shutdown cleanly
-* F3+L1/R1: perfnorm/perfmax
+* F3 + left/right	-> volume
+* F3 + up/down 	-> brightness
+* power 		-> suspend
+* F3 + power 	-> shutdown
+* F3 + L 		-> perfmax
+* F3 + R		-> perfnorm
