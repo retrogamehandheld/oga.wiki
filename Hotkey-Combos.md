@@ -24,6 +24,7 @@
 ## DraStic Mapping
 
 # The Retro Arena
+## EmulationStation
 * F3 + F4 -> EmulationStation Menu
 * F3 + left/right -> volume
 * F3 + up/down -> brightness
@@ -31,6 +32,15 @@
 * F3 + power -> shutdown
 * F3 + L -> perfmax
 * F3 + R -> perfnorm
+## In-Game
+* F3 + Y -> FPS on/off
+* F3 + X -> Reset
+* F3 + A -> Toggle FF
+* F3 + B -> Pause
+* F3 + L -> Load State
+* F3 + R -> Save State
+* F3 + left/right -> volume
+* F3 + up/down -> brightness
 
 # RetroRoller
 * F3 + left/right	-> volume
