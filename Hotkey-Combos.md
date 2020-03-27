@@ -26,14 +26,14 @@
 * F3 + up/down -> brightness
 * power -> suspend
 * F3 + power -> shutdown
-## EmulationStation
-* F3 + F4 -> EmulationStation Menu
-* F3 + L -> perfmax
-* F3 + R -> perfnorm
 ## In-Game
-* F3 + Y -> FPS on/off
-* F3 + X -> Reset
-* F3 + A -> Toggle FF
-* F3 + B -> Pause
-* F3 + L -> Load State
-* F3 + R -> Save State
+* F3 + F4 -> EmulationStation Menu
+* F1 + X -> In-game menu
+* F1 + L1 -> Save States
+* F1 + R1 -> Load States
+* F1 + F4 -> Toggle FPS
+* F1 + F5 -> Toggle Fast Forward
+* F1 + F6 -> Quit RetroArch
+* F1 + Y -> Screenshot
+* F1 + B -> Reset Game
+* F1 + A -> Pause Game
