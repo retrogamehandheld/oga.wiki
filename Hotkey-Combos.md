@@ -20,7 +20,8 @@
 * F6 = PPSSPP Menu
 
 
-# The Retro Arena / RetroRoller
+# The Retro Arena
+![Reference image](https://img1.wsimg.com/isteam/ip/9dd06cfd-506c-467f-9782-099b8e9a8164/OGAHotkeys.png/:/rs=w:1300,h:800)
 ## Global
 * F3 + left/right -> volume
 * F3 + up/down -> brightness
