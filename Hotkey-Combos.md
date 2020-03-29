@@ -38,3 +38,10 @@
 * F1 + Y -> Screenshot
 * F1 + B -> Reset Game
 * F1 + A -> Pause Game
+## DraStic
+* F1 - Menu
+* F2 - Swap screens
+* F3 - Swap screens
+* F4 - Touch
+* F5 - Select
+* F6 - Start
