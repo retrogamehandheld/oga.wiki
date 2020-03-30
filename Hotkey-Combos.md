@@ -2,17 +2,17 @@
 ## Global:
 * F3 + Dpad up/down changes volume
 * F3 + Dpad left/right changes brightness
-* F3 + Right bumper toggles between headphones and speakers
+* F3 + Right bumper toggles mute
 ## In-game:
 * F1 + Up/down controls volume
 * F1 + LB Loads Savestate / RB saves
-* F1 + 4 Shows/hides FPS
-* F1 + 5 fast forward
-* F1 + 6 quits game
-* F1 + x loads menu (this also works with 3 + 4)
+* F1 + F4 Shows/hides FPS
+* F1 + F5 fast forward
+* F1 + F6 quits game
+* F1 + x loads menu (this also works with F3 + F4)
 * F1 + b resets
 * F1 + dpad left/right change save slot
-* For other emulators F1 + 6 quits emulator
+* For other emulators F1 + F6 quits emulator
 ## PPSSPP-specific Mapping
 * F1 = Exit PPSSPP
 * F3 = Select
