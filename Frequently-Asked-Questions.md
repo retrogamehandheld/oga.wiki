@@ -29,7 +29,7 @@ Revision 1.1 of the device has built in WiFi, but if you have a 1.0 device or yo
 * [AmeriDroid WiFi Module 5](https://ameridroid.com/products/wifi-module-5)
 * [TP-Link TL-WN725N](https://www.amazon.com/TP-Link-wireless-network-Adapter-SoftAP/dp/B008IFXQFU/)
 * [Goliton RT3070](https://www.amazon.com/Goliton-Wireless-Network-Transmitter-Receiver/dp/B016I6DJ5C/)
-* [Netgear A6100] (https://www.netgear.com/support/product/A6100.aspx)
+* [Netgear A6100](https://www.netgear.com/support/product/A6100.aspx)
 
 ## What's the root password?<br>
 Depends on what OS you're running:<br>
