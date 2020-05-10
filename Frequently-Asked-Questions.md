@@ -27,7 +27,7 @@ Revision 1.1 of the device has built in WiFi, but if you have a 1.0 device or yo
 * [ODROID WiFi Module 0](https://ameridroid.com/products/wifi-module-0)
 * [ODROID WiFi Module 5a](https://ameridroid.com/products/wifi-module-5a)
 * [AmeriDroid WiFi Module 5](https://ameridroid.com/products/wifi-module-5)
-* [TP-Link TL-WN725N](https://www.amazon.com/TP-Link-wireless-network-Adapter-SoftAP/dp/B008IFXQFU/)
+* [TP-Link TL-WN725N](https://www.amazon.com/TP-Link-wireless-network-Adapter-SoftAP/dp/B008IFXQFU/) - Note: Not compatible with RetroRoller3
 * [Goliton RT3070](https://www.amazon.com/Goliton-Wireless-Network-Transmitter-Receiver/dp/B016I6DJ5C/)
 * [Netgear A6100](https://www.netgear.com/support/product/A6100.aspx)
 
