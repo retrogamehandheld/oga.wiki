@@ -31,6 +31,8 @@ Revision 1.1 of the device has built in WiFi, but if you have a 1.0 device or yo
 * [Goliton RT3070](https://www.amazon.com/Goliton-Wireless-Network-Transmitter-Receiver/dp/B016I6DJ5C/)
 * [Netgear A6100](https://www.netgear.com/support/product/A6100.aspx)
 
+Note thart there are issues with some high-powered (5 GHz) WiFi devices and the Rev1.1 "Black Edition" devices. 
+
 ## What's the root password?<br>
 Depends on what OS you're running:<br>
 * Stock: Logon with odroid/odroid and use sudo
