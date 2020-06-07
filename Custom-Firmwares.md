@@ -5,7 +5,7 @@ The term is a bit of a misnomer, as these are really OS builds but there are a l
 This is the HardKernel developed "official" firmware for the device. Based on Ubuntu, Emulation Station, and libretro along with standalone emulators, but with custom functionality added to improve the user experience. However, the developer has clearly indicated that this, while usable as a standalone OS, is meant as more of a development sandbox and tool for other OS developers to use, and to source libraries from. 
 
 # Top Tier Distributions<br>
-## [RetroRoller 3.0])https://github.com/valadaa48/retroroller/wiki) ([GitHub](https://github.com/valadaa48/retroroller))
+## [RetroRoller 3.0](https://github.com/valadaa48/retroroller/wiki) ([GitHub](https://github.com/valadaa48/retroroller))
 Based on Arch Linux for ARM, the entire image is subject to a rolling release schedule, rather than major milestone releases. In addition, the new RetroRoller includes a port of the advanced EmulationStation from EmuELEC/Batocera, as well as a slick custom NCurses-based launcher, while still providing a hybrid 32/64 bit environment to run all of the best performing emulators, including N64 and Dreamcast. In addition, all the software, including the RetroArch cores, have been re-compiled to be hyper-optimized for the platform. In place updates are provided by Arch's pacman system. 
 
 ## [The Retro Arena](https://forum.odroid.com/viewtopic.php?f=193&t=37281) ([Homepage](https://theretroarena.com/),[GitHub](https://github.com/Retro-Arena)):<br>  
