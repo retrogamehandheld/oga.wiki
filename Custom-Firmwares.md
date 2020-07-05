@@ -16,7 +16,7 @@ This buildroot-based distribution descends from the ELEC (Embedded Linux Enterta
 
 # Second-tier distributions<br>
 
-## [RRVL - RetroRoller Void Linux Edition](https://mega.nz/file/XwlUyQiC#Z7I01cVlT8vt3NhJuLuGg5JJPGoMV1CykSunE3Ck_ZY)([Wiki](https://github.com/valadaa48/retroroller/wiki/RRVL))
+## [RRVL - RetroRoller Void Linux Edition](https://mega.nz/file/XwlUyQiC#Z7I01cVlT8vt3NhJuLuGg5JJPGoMV1CykSunE3Ck_ZY) ([Wiki](https://github.com/valadaa48/retroroller/wiki/RRVL))
 RetroRoller taken one step further, this is the slimmest and lightest OGA distribution around. Based on Void Linux, this build replaces systemd with the much lighter runit, and uses a custom launcher module within RetroArch to launch external emulators when necessary, eliminating the need for  EmulationStation or any other frontends entirely. This distribution is definitely for the reasonably technical, and not for the faint of heart, as Void is not a commonly used Linux distribution, and Windows file sharing is not yet available. This is also a rolling release, and updates are provided by Void's xbps package system. 
 
 ## [Batocera](https://batocera.org/upgrades/odroidgoa/beta/last/) ([Homepage](https://batocera.org/),[GitHub](https://github.com/batocera-linux/batocera.linux))
