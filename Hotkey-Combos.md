@@ -1,3 +1,18 @@
+# RetroRoller
+[From the RetroRoller Wiki](https://github.com/valadaa48/retroroller/wiki/Hotkeys)
+![From the RetroRoller Wiki](https://camo.githubusercontent.com/13c352235eb553a768c157e8d3512422a7b02741/68747470733a2f2f692e696d6775722e636f6d2f575870714875352e706e67)
+
+# RRVL
+| Keys | Function |
+|---|---|
+| Power | Sleep/wake |
+| F5 + Power | Shutdown |
+| F5 +  Dpad Left/Right | Adjust volume |
+| F5 + Dpad Up/Down | Adjust brightness |
+| F5 + L1 | Normal performance mode |
+| F5 + R1 | Max performance mode |  
+
+
 # EmuELEC
 ## Global:
 * F3 + Dpad up/down changes volume
