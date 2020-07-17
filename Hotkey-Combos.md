@@ -1,6 +1,12 @@
 # RetroRoller
-[From the RetroRoller Wiki](https://github.com/valadaa48/retroroller/wiki/Hotkeys)
-![From the RetroRoller Wiki](https://camo.githubusercontent.com/13c352235eb553a768c157e8d3512422a7b02741/68747470733a2f2f692e696d6775722e636f6d2f575870714875352e706e67)
+| Keys | Function |
+|---|---|
+| Power | Sleep/wake |
+| F2 + Power | Shutdown |
+| F2 +  Dpad Left/Right | Adjust volume |
+| F2 + Dpad Up/Down | Adjust brightness |
+| F2 + L1 | Normal performance mode |
+| F2 + R1 | Max performance mode |  
 
 # RRVL
 | Keys | Function |
