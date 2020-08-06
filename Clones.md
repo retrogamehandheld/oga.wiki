@@ -11,6 +11,6 @@ Not to be confused with the plain ZPG, which is an Android device, the ZPG Pro i
 The PowKiddy device also follows similar design language as the RK2020, omitting two function keys, though it appears to have a full set of four shoulder buttons and built-in WiFi. 
 ![](https://i1.wp.com/obscurehandhelds.com/wp-content/uploads/2020/07/rgb01_front_left_1000.jpg?w=1000&ssl=1)
 
-# Anbernic RG351p - Coming end of August
-Probably the most awaited device, this one also seems to stray the most from the original OGA design. Anbernic replaced the USB-A port with a USB-C port for OTG use, and also connected the USB-C charging port to data, for two data ports. Anbernic also added a second analog stick and gave both of them click-button functionality, which combined with start/select and the "volume" controls should add up to the full 6 function buttons. In addition there are stereo speakers and built-in WiFi
+# Anbernic RG351p - Coming soon
+Probably the most awaited device, this one also seems to stray the most from the original OGA design. Anbernic replaced the USB-A port with a USB-C port for OTG use, and also connected the USB-C charging port to data, for two data ports. Anbernic also added a second analog stick and gave both of them click-button functionality. In addition there are stereo speakers and built-in WiFi. Unfortunately, the volume buttons (which might have been the last two function buttons) seem to have been replaced by a volume wheel. While this is a very popularly requested feature, the loss of two of the function keys may become a compatibility issue. 
 ![](https://i.redd.it/j17g5zfcg2b51.png)
