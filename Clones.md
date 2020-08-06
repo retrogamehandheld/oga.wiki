@@ -5,7 +5,6 @@ These are the guys that started it all, or at least got out the door first. This
 
 # [PowKiddy RGB10](https://www.aliexpress.com/item/1005001265489210.html?spm=a2g0o.productlist.0.0.4db28bcdnfGT65&algo_pvid=605dd9d2-bef6-4814-aa49-6f64eacf2a3d&algo_expid=605dd9d2-bef6-4814-aa49-6f64eacf2a3d-1&btsid=0b0a0ae215963025509018525ec2e3&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
 The PowKiddy device also follows similar design language as the RK2020, omitting two function keys, though it appears to have a full set of four shoulder buttons and built-in WiFi. 
-![](https://i1.wp.com/obscurehandhelds.com/wp-content/uploads/2020/07/rgb01_front_left_1000.jpg?w=1000&ssl=1)
 
 # ZPG Pro - coming soon
 Not to be confused with the plain ZPG, which is a hand-built Android device, the ZPG Pro is another OGA clone, which fairly closely follows the OGA Black Edition design. 6 function buttons, 4 shoulders, ZPG plans to add Wifi, Bluetooth and an HDMI out port to the device, though whether the OSes will support all of these remains an open question. Still, with a full 6 function buttons, this device may have the fewest compatibility issues with existing Odroid Go Advance OS builds. 
