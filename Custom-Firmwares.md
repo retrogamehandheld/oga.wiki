@@ -18,6 +18,7 @@ A distribution from The Retro Arena, there are now actually two parallel version
 ## [EmuELEC](https://forum.odroid.com/viewtopic.php?f=193&t=37516) ([GitHub](https://github.com/EmuELEC/EmuELEC),[Wiki](https://github.com/EmuELEC/EmuELEC/wiki))<br>
 This buildroot-based distribution descends from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes, and was originally designed for set-top boxes. It consists of an advanced customized EmulationStation (sourced from Batocera and further modified), RetroArch, and other elements, along with stock's LibGo2 library and some menu-driven CPU governor override options. This OS exposes a huge amount of functionality via menus, and is great for people who want fine control over their systems without needing to crawl under the hood. In-place updating is a simple matter of placing an updater package in the proper directory and rebooting. Note that while EmuELEC uses a 64 bit kernel, it's 32 bit userland is limited to 32 bit applications (buildroot can't support multiple architectures). <br>
 **Compatibility: Odroid Go Advance, Odroid Go Advance Black Edition**
+**Comes with RK2020 and PowKiddy RGB10 but is not supported by author**
 
 ## [Android - LineageOS](https://forum.odroid.com/viewtopic.php?f=194&t=38293)
 One author is working on porting Lineage to the OGA platform and has made a lot of progress, though he still has a ways to go. It's...well, Android. :)
