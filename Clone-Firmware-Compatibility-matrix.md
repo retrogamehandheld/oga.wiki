@@ -2,6 +2,7 @@
 |-|-----|-----|-----|-----|-----|
 | Stock Ubuntu | Supported | Unknown | Unknown | Unknown | Unknown |
 | TheRA (Ubuntu) | Supported | Third-party support | Unknown | Unknown | Unknown |
+| TheRA-NTFS | Supported | Support | Unknown | Unknown | Unknown |
 | TheRA (Arch) | Supported| Unknown | Unknown | Unknown | Unknown |
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | Unknown | Unknown|
 | RetroRoller | Supported | Hotkey missing, unsupported | Unknown | Unknown| Unknown | 
