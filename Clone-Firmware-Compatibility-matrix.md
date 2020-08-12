@@ -5,7 +5,7 @@
 | TheRA-NTFS | Supported | Supported |  ?| ?| ?|
 | TheRA (Arch) | Supported| Doesn't work, unsupported| ?| ?| ?|
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | ?| ?|
-| RetroRoller | Supported | Won't boot, unsupported |  ?| ?| ?|
+| RetroRoller | Supported | Doesn't work, unsupported |  ?| ?| ?|
 | RRVL | Supported | Works, unsupported | ?| ?| ?|
 | Batocera | Supported | ?| ?| ?| ?|
 | RetroELEC | Supported | ?| ?| ?| ?|
