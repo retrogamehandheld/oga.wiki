@@ -1,4 +1,4 @@
-|OS | Odroid Go Adv BE | RK2020 | PowKiddy RGB10 | ZPG Pro | Anbernic RG351
+|OS | OGA BE | RK2020 | PK RGB10 | ZPG Pro | RG351
 |-|-----|-----|-----|-----|-----|
 | Stock Ubuntu | Supported | Unknown | Unknown | Unknown | Unknown |
 | TheRA (Ubuntu) | Supported | Third-party support | Unknown | Unknown | Unknown |
