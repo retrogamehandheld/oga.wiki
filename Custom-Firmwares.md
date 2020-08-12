@@ -31,6 +31,9 @@ RetroRoller taken one step further, this is the slimmest and lightest OGA distri
 **Compatibility: Odroid Go Advance, Odroid Go Advance Black Edition**<br>
 **Theoretically usable with any device with custom button config but only supported on Odroid devices**
 
+## [TheRA-NTFS](http://rk2020.wtfix.com/)
+This is a fork of The Retro Arena project's Ubuntu-based build, developed and supported by Christian_Haitian with permission from the original project. As the name implies, the build adds NTFS support to the existing kernel, and makes an NTFS partition available to write ROMs to from a Windows machine. In addition, the author has chosen to support the RK2020 OGA-clone device, so that those buying it would not be stuck with an unsupported EmuELEC as their only OS choice. 
+
 ## [Batocera](https://batocera.org/upgrades/odroidgoa/beta/last/) ([Homepage](https://batocera.org/),[GitHub](https://github.com/batocera-linux/batocera.linux))
 A popular retrogaming distribution forked from RecalBox and based on Buildroot, this build is designed to be very lightweight and efficient, and is in fact the source of EmuELEC's advanced version of EmulationStation. Batocera is 100% 32 bit (unlike EmuELEC's hybrid 64 bit kernel and 32 bit userspace) but has acceptable performance on most emulators, as well as some features desired by some, such as B to select, A to cancel, and background music enabled by default in the UX. This also has an in-place online updater ported from their other platforms. While Batocera is not a terribly popular OGA distribution on it's own, it does serve as a base for many pre-rolled distributions that include BIOS and ROMs already.  <br>
 **Compatibility: Odroid Go Advance, Odroid Go Advance Black Edition**
