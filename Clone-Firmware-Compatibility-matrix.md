@@ -5,7 +5,7 @@
 | TheRA-NTFS | Supported | Supported | Unknown | Unknown | Unknown |
 | TheRA (Arch) | Supported| Unknown | Unknown | Unknown | Unknown |
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | Unknown | Unknown|
-| RetroRoller | Supported | Hotkey missing, unsupported | Unknown | Unknown| Unknown | 
+| RetroRoller | Supported | Won't boot, unsupported | Unknown | Unknown| Unknown | 
 | RRVL | Supported | Works, Hotkey missing, unsupported | Unknown | Unknown | Unknown |
 | Batocera | Supported | Unknown | Unknown | Unknown | Unknown |
 | RetroELEC | Supported | Unknown | Unknown | Unknown | Unknown |
