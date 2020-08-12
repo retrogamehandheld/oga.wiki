@@ -1,14 +1,14 @@
 |OS | OGA BE | RK2020 | PK RGB10 | ZPG Pro | RG351
 |-|-----|-----|-----|-----|-----|
-| Stock Ubuntu | Supported | Unknown | Unknown | Unknown | Unknown |
-| TheRA (Ubuntu) | Supported | Unsupported | Unknown | Unknown | Unknown |
-| TheRA-NTFS | Supported | Supported | Unknown | Unknown | Unknown |
-| TheRA (Arch) | Supported| Unknown | Unknown | Unknown | Unknown |
-| EmuELEC | Supported | Included, Unsupported | Included, Unsupported | Unknown | Unknown|
-| RetroRoller | Supported | Won't boot, unsupported | Unknown | Unknown| Unknown | 
-| RRVL | Supported | Works, unsupported | Unknown | Unknown | Unknown |
-| Batocera | Supported | Unknown | Unknown | Unknown | Unknown |
-| RetroELEC | Supported | Unknown | Unknown | Unknown | Unknown |
-| OGSTA | Supported | Unknown | Unknown | Unknown | Unknown |
-| Debian | Supported | Unknown | Unknown | Unknown | Unknown |
-| Android/Lineage | Supported | Unknown | Unknown | Unknown | Unknown |
+| Stock Ubuntu | Supported | ?| ?| ?| ?|
+| TheRA (Ubuntu) | Supported |Doesn't work, unsupported| ?| ?| ?|
+| TheRA-NTFS | Supported | Supported |  ?| ?| ?|
+| TheRA (Arch) | Supported| Doesn't work, unsupported| ?| ?| ?|
+| EmuELEC | Supported | Included, Unsupported | Included, Unsupported | ?| ?|
+| RetroRoller | Supported | Won't boot, unsupported |  ?| ?| ?|
+| RRVL | Supported | Works, unsupported | ?| ?| ?|
+| Batocera | Supported | ?| ?| ?| ?|
+| RetroELEC | Supported | ?| ?| ?| ?|
+| OGSTA | Supported |  ?| ?| ?| ?|
+| Debian | Supported |  ?| ?| ?| ?|
+| Android/Lineage | Supported |  ?| ?| ?| ?|
