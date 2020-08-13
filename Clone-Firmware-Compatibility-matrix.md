@@ -1,6 +1,6 @@
 |OS | OGA BE | RK2020 | PK RGB10 | ZPG Pro | RG351
 |-|-----|-----|-----|-----|-----|
-| Stock Ubuntu | Supported | ?| ?| ?| ?|
+| Stock Ubuntu | Supported | Unsupported| Unsupported|Unsupported|Unsupported|
 | TheRA (Ubuntu) | Supported |Doesn't work, unsupported| ?| ?| ?|
 | TheRA-NTFS | Supported | Supported |  ?| ?| ?|
 | TheRA (Arch) | Supported| Doesn't work, unsupported| ?| ?| ?|
