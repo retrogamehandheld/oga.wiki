@@ -7,7 +7,7 @@
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | ?| ?|
 | RetroRoller | Supported | Doesn't work, unsupported |  ?| ?| ?|
 | RRVL | Supported | Works, unsupported | ?| ?| ?|
-| Batocera | Supported | ?| ?| ?| ?|
+| Batocera | Supported | Supported| ?| ?| ?|
 | RetroELEC | Supported | ?| ?| ?| ?|
 | OGSTA | Supported |  ?| ?| ?| ?|
 | Debian | Supported |  ?| ?| ?| ?|
