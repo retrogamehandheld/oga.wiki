@@ -1,11 +1,11 @@
 |OS | OGA BE | RK2020 | PK RGB10 | ZPG Pro | RG351
 |-|-----|-----|-----|-----|-----|
 | Stock Ubuntu | Supported | Unsupported| Unsupported|Unsupported|Unsupported|
-| TheRA (Ubuntu) | Supported |Doesn't work, unsupported| ?| ?| ?|
+| TheRA (Ubuntu) | Supported |Doesn't work, unsupported| Unsupported|Unsupported|Unsupported|
 | TheRA-NTFS | Supported | Supported |  ?| Included, unsupported| ?|
-| TheRA (Arch) | Supported| Doesn't work, unsupported| ?| ?| ?|
+| TheRA (Arch) | Supported| Doesn't work, unsupported|Unsupported|Unsupported|Unsupported|
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | ?| ?|
-| RetroRoller | Supported | Doesn't work, unsupported |  ?| ?| ?|
+| RetroRoller | Supported | Doesn't work, unsupported | Unsupported|Unsupported|Unsupported|
 | RRVL | Supported | Works, unsupported | Works, unsupported| ?| ?|
 | Batocera | Supported | Supported| ?| ?| ?|
 | RetroELEC | Supported | ?| ?| ?| ?|
