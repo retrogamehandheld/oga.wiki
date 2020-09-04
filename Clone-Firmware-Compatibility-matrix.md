@@ -6,7 +6,7 @@
 | TheRA (Arch) | Supported| Doesn't work, unsupported| ?| ?| ?|
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | ?| ?|
 | RetroRoller | Supported | Doesn't work, unsupported |  ?| ?| ?|
-| RRVL | Supported | Works, unsupported | ?| ?| ?|
+| RRVL | Supported | Works, unsupported | Works, unsupported| ?| ?|
 | Batocera | Supported | Supported| ?| ?| ?|
 | RetroELEC | Supported | ?| ?| ?| ?|
 | OGSTA | Supported |  ?| ?| ?| ?|
