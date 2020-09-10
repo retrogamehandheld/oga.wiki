@@ -14,6 +14,11 @@ Originally RetroRoller taken one step further, this is the slimmest and lightest
 This buildroot-based distribution descends from the ELEC (Embedded Linux Entertainment Center) family of Linux OSes, and was originally designed for set-top boxes. It consists of an advanced customized EmulationStation (sourced from Batocera and further modified), RetroArch, and other elements, along with stock's LibGo2 library and some menu-driven CPU governor override options. This OS exposes a huge amount of functionality via menus, and is great for people who want fine control over their systems without needing to crawl under the hood. In-place updating is a simple matter of placing an updater package in the proper directory and rebooting. Recently EmuELEC has moved to a fully 64 bit environment and has received a significant performance boost as a result. <br>
 
 
+
+## [TheRA-NTFS](http://rk2020.wtfix.com/)
+This is a fork of The Retro Arena project's Ubuntu-based build, developed and supported by Christian_Haitian with permission from the original project. As the name implies, the build adds NTFS support to the existing kernel, and makes an NTFS partition available to write ROMs to from a Windows machine. In addition, the author has chosen to support the RK2020 OGA-clone device, so that those buying it would not be stuck with an unsupported EmuELEC as their only OS choice. Support for the PowKiddy RGB10 and ZPG Pro are expected soon.
+
+
 ## [The Retro Arena](https://forum.odroid.com/viewtopic.php?f=193&t=37281) ([Homepage](https://theretroarena.com/),[GitHub](https://github.com/Retro-Arena)):<br>  
 A distribution from The Retro Arena, there are now actually two parallel versions: one originally based on HardKernel's stock OS and kernel (Ubuntu), plus the original RetroRoller, while the Arch version trades the stock Ubuntu underpinnings for RetroRoller3's Arch Linux system. This is probably the best choice for people looking for a "pick up and go" OS image for their Go Advance, as both images are intended to be extremely simple and straightforward to use, and offer high system support and compatibility. The Arch version is slimmer but also slightly more tinkerer-oriented.  Updates are currently limited to the RetroArch cores and are handled within RetroArch itself. <br>
 
@@ -25,11 +30,6 @@ One author is working on porting Lineage to the OGA platform and has made a lot 
 
 ## [RetroRoller](https://github.com/valadaa48/retroroller/wiki) ([GitHub](https://github.com/valadaa48/retroroller))
 Based on Arch Linux for ARM, this slim OS is subject to a rolling release schedule, rather than major milestone releases (and re-flashes). In addition, the new RetroRoller includes a port of the advanced EmulationStation from EmuELEC/Batocera, plus an option to boot right to RetroArch as well as an optional custom NCurses-based launcher. In place updates are provided by Arch's pacman system, and a full system update is accessible via the RetroLauncher menu or EmulationStation's RetroArch menu, as well as via SSH.  While it's sister build RRVL has surpassed it, RetroRoller is still being supported by packages coming from the now-upstream RRVL project.
-
-
-## [TheRA-NTFS](http://rk2020.wtfix.com/)
-This is a fork of The Retro Arena project's Ubuntu-based build, developed and supported by Christian_Haitian with permission from the original project. As the name implies, the build adds NTFS support to the existing kernel, and makes an NTFS partition available to write ROMs to from a Windows machine. In addition, the author has chosen to support the RK2020 OGA-clone device, so that those buying it would not be stuck with an unsupported EmuELEC as their only OS choice. Support for the PowKiddy RGB10 and ZPG Pro are expected soon.
-
 
 ## [Batocera](https://batocera.org/upgrades/odroidgoa/beta/last/) ([Homepage](https://batocera.org/),[GitHub](https://github.com/batocera-linux/batocera.linux))
 A popular retrogaming distribution forked from RecalBox and based on Buildroot, this build is designed to be very lightweight and efficient, and is in fact the source of EmuELEC's advanced version of EmulationStation. Batocera is 100% 32 bit (unlike EmuELEC's hybrid 64 bit kernel and 32 bit userspace) but has acceptable performance on most emulators, as well as some features desired by some, such as B to select, A to cancel, and background music enabled by default in the UX. This also has an in-place online updater ported from their other platforms. While Batocera is not a terribly popular OGA distribution on it's own, it does serve as a base for many pre-rolled distributions that include BIOS and ROMs already.  <br>
