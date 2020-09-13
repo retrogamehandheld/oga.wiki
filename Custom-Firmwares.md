@@ -16,7 +16,7 @@ This buildroot-based distribution descends from the ELEC (Embedded Linux Enterta
 
 
 ## [TheRA-NTFS](http://rk2020.wtfix.com/)
-This is a fork of The Retro Arena project's Ubuntu-based build, developed and supported by Christian_Haitian with permission from the original project. As the name implies, the build adds NTFS support to the existing kernel, and makes an NTFS partition available to write ROMs to from a Windows machine. In addition, the author has chosen to support the RK2020 OGA-clone device, so that those buying it would not be stuck with an unsupported EmuELEC as their only OS choice. Support for the PowKiddy RGB10 and ZPG Pro are expected soon.
+This is a fork of The Retro Arena project's Ubuntu-based build, developed and supported by Christian_Haitian with permission from the original project. As the name implies, the build adds NTFS support to the existing kernel, and makes an NTFS partition available to write ROMs to from a Windows machine. In addition, the author has chosen to support the RK2020 OGA-clone device, so that those buying it would not be stuck with an unsupported EmuELEC as their only OS choice. SAn image was also released for the PowKiddy RGB10, and a third image for the ZPG Pro is expected.
 
 
 ## [The Retro Arena](https://forum.odroid.com/viewtopic.php?f=193&t=37281) ([Homepage](https://theretroarena.com/),[GitHub](https://github.com/Retro-Arena)):<br>  
