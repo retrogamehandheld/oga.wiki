@@ -8,7 +8,3 @@
 | RetroRoller | Supported | Doesn't work, unsupported | Unsupported|Unsupported|Unsupported|
 | RRVL | Supported | hotkey missing, unsupported | Works, unsupported| ?| ?|
 | Batocera | Supported | Supported| ?| ?| ?|
-| RetroELEC | Supported | ?| ?| ?| ?|
-| OGSTA | Supported |  ?| ?| ?| ?|
-| Debian | Supported |  ?| ?| ?| ?|
-| Android/Lineage | Supported |  ?| ?| ?| ?|
