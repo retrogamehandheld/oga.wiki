@@ -2,7 +2,7 @@
 |-|-----|-----|-----|-----|-----|
 | Stock Ubuntu | Supported | Unsupported| Unsupported| Included, Unsupported|Unsupported|
 | TheRA (Ubuntu) | Supported |Doesn't work, unsupported| Unsupported|Unsupported|Unsupported|
-| TheRA-NTFS | Supported | Supported | Support planned| ?| ?|
+| TheRA-NTFS | Supported | Supported | Supported| ?| ?|
 | TheRA (Arch) | Supported| Doesn't work, unsupported|Unsupported|Unsupported|Unsupported|
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | ?| ?|
 | RetroRoller | Supported | Doesn't work, unsupported | Unsupported|Unsupported|Unsupported|
