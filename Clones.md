@@ -3,7 +3,7 @@ They say imitation is the best form of flattery. The OGA probably holds a record
 Use the following link to [Compare sizes](https://comparesizes.com/comparison/RGB10-vs-RG351P-vs-ZPG-Pro-vs-Odroid-Go-Advance-vs-RK2020/1600441579845)
 
 
-# [ZPG Pro](https://whatskogame.com/collections/handheld-game-console/products/gkd-zpg-pro-handeld-game-console)
+# [ZPG Pro](https://www.myretrogamecase.com/products/z-pocket-game-pro-zpg-pro-)
 Not to be confused with the plain ZPG, which is a hand-built Android device, the ZPG Pro is another OGA clone, which fairly closely follows the OGA Black Edition design. 6 function buttons (though two are meant to be dedicated volume, but there is also a clickable L3), 4 shoulders (though stacked rather than side-by-side). ZPG also added Wifi, Bluetooth and an HDMI out port to the device, though whether the OSes will support HDMI remains an open question. Also, there is no USB-A port for OTG, the single USB-C port handles both OTG and charging duties, for better or for worse. Also, the device seems to be locked to specific OSes for now.
 
 # [Anbernic RG351p](https://anbernic.aliexpress.com/store/3850034)
