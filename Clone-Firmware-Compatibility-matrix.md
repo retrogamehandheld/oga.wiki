@@ -3,6 +3,6 @@
 | TheRA  | Supported |Doesn't work| Unsupported|Unsupported|Unsupported|
 | TheRA-NTFS | Supported | Supported | Supported| ?| Planned|
 | EmuELEC | Supported | Included, Unsupported | Included, Unsupported | Included, Unsupported|Included, Unsupported|
-| RRVL | Supported | hotkey missing, unsupported | Works, unsupported| Unsupported| Unsupported|
+| RRVL | Supported | hotkey missing, unsupported | Works, unsupported| Unsupported| Planned|
 | RetroRoller | Supported | Doesn't work, unsupported | Unsupported|Unsupported|Unsupported|
 | Batocera | Supported | Supported| ?| ?| ?|
