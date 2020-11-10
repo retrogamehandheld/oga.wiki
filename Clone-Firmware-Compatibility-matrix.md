@@ -2,7 +2,7 @@
 |-|-----|-----|-----|-----|-----|
 | TheRA  | Supported |Doesn't work| Unsupported|Inlcuded, Unsupported|Unsupported|
 | ArkOS | Supported | Supported | Supported| ?| Planned|
-| EmuELEC | Supported | Included, Unsupported | Included, Unsupported |  Unsupported|Included, Unsupported|
+| EmuELEC | Supported | Included, Unsupported | Included, Unsupported |  Unsupported|Included, Unsupported (351ELEC available)|
 | RRVL | Supported | hotkey missing, unsupported | Works, unsupported| Unsupported| Planned?|
 | RetroRoller | Supported | Doesn't work, unsupported | Unsupported|Unsupported|Unsupported|
 | Batocera | Supported | Supported| ?| ?| Supported|
