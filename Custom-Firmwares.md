@@ -19,8 +19,6 @@ A distribution from The Retro Arena, this build is based on the stock Ubuntu com
 ## [ArkOS](http://arkos.hopto.me) <br>
 This started off as a fork of The Retro Arena project's Ubuntu-based build, developed and supported by Christian_Haitian with permission from the original project. Initially it was just a supported for the RK2020 and RGB10 clones with an NTFS partition. Since then the author has reanemd it ArkOS (Another RK3326 OS), added a new kernel with exFAT support, online updates, and a new fork of the FCAMOD version of EmulationStation, with added statusbar reporting for volume, brightness, and WiFi status. All of these elements have made ArkOS a unique and desirable build in it's own right. Both versions of the OGA are also supported, and support for the OGS is planned.     
 
-
-
 ## [351ELEC](https://github.com/fewtarius/351ELEC)<br>
 This is a fork of the EmuELEC sources with some modifications to allow it to work on the RG351p device. This uses a Windows-compatible ROMs partition for faster ROM transfers, and also includes a modified kernel that allows for 1.5 GHz speeds. This branch is still available but has been closed as "stable."
 
