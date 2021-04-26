@@ -1,8 +1,6 @@
-|OS | OGA BE | RK2020 | PK RGB10 | ZPG Pro | RG351
+|OS | OGA | OGS | RK2020 | RGB10 | RGB10Max| RG351p| RG351v
 |-|-----|-----|-----|-----|-----|
-| TheRA  | Supported |Doesn't work| Unsupported|Inlcuded, Unsupported|Supported|
-| ArkOS | Supported | Supported | Supported| ?| Supported|
-| EmuELEC | Supported | Included, Unsupported | Included, Unsupported |  Unsupported|Included, Unsupported (351ELEC available)|
-| RRVL | Supported | hotkey missing, unsupported | Works, unsupported| Unsupported| Unsupported|
-| RetroRoller | Supported | Doesn't work, unsupported | Unsupported|Unsupported|Unsupported|
-| Batocera | Supported | Supported| ?| ?| Supported|
+| TheRA  | Supported |Planned||Unsupported| Unsupported|Unsupported|Supported| Supported|
+| ArkOS | Supported | Supported | Supported | Supported| Planned | Legacy| Unsupported|
+| EmuELEC | Supported | Supported | Unsupported | Unsupported| Unsupported|Unsupported|Unsupported|
+| Batocera | Supported | Supported| Supported| Supported|Planned||Unsupported|Unsupported|
