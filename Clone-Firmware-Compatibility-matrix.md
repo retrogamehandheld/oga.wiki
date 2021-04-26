@@ -3,4 +3,4 @@
 | TheRA  | Supported |Planned|Unsupported| Unsupported|Unsupported|Supported| Supported|Unsupported|
 | ArkOS | Supported | Supported | Supported | Supported| Planned | Legacy| Unsupported|Unsupported|
 | EmuELEC | Supported | Supported | Unsupported | Unsupported| Unsupported|Unsupported|Unsupported|Supported|
-| Batocera | Supported | Supported| Supported| Supported|Planned|Unsupported|Unsupported|Unsupported|
+| Batocera | Supported | Supported| Supported| Supported|Planned|Supported|Supported|Unsupported|
