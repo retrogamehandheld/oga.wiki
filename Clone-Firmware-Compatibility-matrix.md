@@ -1,4 +1,4 @@
-|OS | OGA | OGS | RK2020 | RGB10 | RGB10Max| RG351p| RG351v| Gameforce Chi
+|OS | OGA | OGS | RK2020 | RGB10/20 | RGB10Max| RG351p| RG351v| Gameforce Chi
 |-|-----|-----|-----|-----|-----|-----|-----|----|
 | TheRA  | Supported |Planned|Unsupported| Unsupported|Unsupported|Supported| Supported|Unsupported|
 | ArkOS | Supported | Supported | Supported | Supported| Planned | Legacy| Unsupported|Unsupported|
