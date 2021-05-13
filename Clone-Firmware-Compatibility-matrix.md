@@ -5,3 +5,4 @@
 | EmuELEC (351ELEC) | Supported | Supported | Unsupported | Unsupported| Unsupported|351ELEC|351ELEC|Supported|
 | Batocera | Supported | Supported| Supported| Supported|Supported|Supported|Supported|Unsupported|
 | RRVL| Legacy| Legacy| Legacy|Unsupported|Unsupported|Unsupported|Unsupported|Unsnsupported|
+| Lakka| Supported| Supported| Supported |Supported|Supported|Supported|Supported|Supported|
