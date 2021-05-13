@@ -17,7 +17,7 @@ A fork of The Retro Arena project's Ubuntu-based build with permission from the 
 ### [RetroOZ](https://forum.odroid.com/viewtopic.php?p=323411)
 This is a fork of ArkOS, and a WIP without a site for now, but it essentially adds OGS/RGB10Max support to ArkOS, along with a few other modifications.
 
-## [Lakka](https://nightly.builds.lakka.tv/latest/OdroidGoAdvance.arm/) ([Homepage](http://www.lakka.tv)
+## [Lakka](https://nightly.builds.lakka.tv/latest/OdroidGoAdvance.arm/) ([Homepage](http://www.lakka.tv))
 Lakka is another descendent of the ELEC family of OSes, made by the RetroArch team, and consists solely of RetroArch running on a Buildroot Linux base. As such, you'll be limited to libretro emulation cores. This has not proven to be a popular choice on the OGA given the limits involved (no standalone N64, DS< or PSP, much less ports), but they officially support the Chi and Andbernic devices as well as the Odroids. 
 
 ## [Batocera](https://batocera.org/upgrades/odroidgoa/beta/last/) ([Homepage](https://batocera.org/),[GitHub](https://github.com/batocera-linux/batocera.linux))
