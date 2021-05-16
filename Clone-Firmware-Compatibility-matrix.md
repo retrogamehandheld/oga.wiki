@@ -2,7 +2,6 @@
 |-|---|-----|-----|-----|-----|----|
 | TheRA  | Supported |Unsupported| Unsupported|Unsupported| Supported|Unsupported|
 | ArkOS (RetroOZ) |  RetroOZ|Supported | Supported| RetroOZ | Legacy|Unsupported|
-| EmuELEC (351ELEC) | Supported | Unsupported | Unsupported|Unsupported but works|351ELEC|Supported|
+| EmuELEC (351ELEC) | Supported | Unsupported | Unsupported|Works, unsupported|351ELEC|Supported|
 | Batocera | Supported | Supported| Supported|Supported|Supported|Unsupported|
-| RRVL| Legacy| Legacy|Unsupported|Unsupported|Unsupported|Unsupported|
 | Lakka| Supported| Supported |Supported|Supported|Supported|Supported|
